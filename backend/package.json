@@ -28,7 +28,7 @@
     "express-mysql-session": "^3.0.3",
     "express-rate-limit": "^8.0.0",
     "express-session": "^1.18.1",
-    "helmet": "^8.1.0",
+    "helmet": "^9.0.0",
     "mysql2": "^3.24.6",
     "nodemailer": "^10.6.1",
     "pino": "^9.6.0",
